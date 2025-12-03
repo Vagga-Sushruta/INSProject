@@ -1,0 +1,5 @@
+{
+  "name": "Copy of RSA Encryption/Decryption Tool",
+  "description": "A web application to generate RSA key pairs, encrypt messages with a public key, and decrypt them with a private key using the browser's native Web Crypto API.",
+  "requestFramePermissions": []
+}
